@@ -1,8 +1,12 @@
 package com.jakkarin.temp.dtos;
 
+import jakarta.validation.constraints.NotBlank;
+
 public class UserDto {
     //name,email
     private String name;
+
+    @NotBlank(message = "Email is required")
     private String email;
 
     public UserDto(String name,String email){
